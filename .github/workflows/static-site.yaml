@@ -9,7 +9,7 @@ on:
 jobs:
   stage-1-checkout:
     name: 1️⃣ Checkout Code
-    runs-on: ubuntu-latest
+    runs-on: demo
     steps:
       - name: Checkout repository
         uses: actions/checkout@v3
